@@ -1,0 +1,21 @@
+{
+  "name": "smarttrade/app",
+  "description": "SmartTrade - Advanced Trading Setup & Plan Management",
+  "require": {
+    "php": "^8.3",
+    "vlucas/phpdotenv": "^5.5",
+    "phpmailer/phpmailer": "^6.8",
+    "firebase/php-jwt": "^6.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Config\\": "config/"
+    }
+  },
+  "scripts": {
+    "migrate": "php artisan migrate",
+    "seed": "php artisan seed",
+    "test": "phpunit"
+  }
+}
