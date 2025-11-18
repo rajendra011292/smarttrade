@@ -1,0 +1,96 @@
+
+=== getByUser() DEBUG 2025-11-17 02:13:24 ===
+userId: 1
+status: null
+page: 1, limit: 50, offset: 0
+Final Query: SELECT * FROM plans WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+Params: Array
+(
+    [0] => 1
+    [1] => 50
+    [2] => 0
+)
+
+Statement prepared successfully
+
+=== EXCEPTION ===
+Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''50' OFFSET '0'' at line 1
+Trace: #0 E:\dev\tools\laragon\www\smarttrade\app\Models\Plan.php(116): PDOStatement->execute(Array)
+#1 E:\dev\tools\laragon\www\smarttrade\app\Controllers\PlanController.php(46): App\Models\Plan->getByUser(1, NULL, 1, 50)
+#2 E:\dev\tools\laragon\www\smarttrade\config\routes.php(164): App\Controllers\PlanController->index()
+#3 E:\dev\tools\laragon\www\smarttrade\config\routes.php(104): Router->callController('PlanController', 'index', Array)
+#4 E:\dev\tools\laragon\www\smarttrade\public\index.php(36): Router->dispatch('/plan', 'GET')
+#5 {main}
+=== END EXCEPTION ===
+
+=== getByUser() DEBUG 2025-11-17 02:15:30 ===
+userId: 1
+status: null
+page: 1, limit: 50, offset: 0
+Final Query: SELECT * FROM plans WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+Params: Array
+(
+    [0] => 1
+    [1] => 50
+    [2] => 0
+)
+
+Statement prepared successfully
+
+=== EXCEPTION ===
+Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''50' OFFSET '0'' at line 1
+Trace: #0 E:\dev\tools\laragon\www\smarttrade\app\Models\Plan.php(116): PDOStatement->execute(Array)
+#1 E:\dev\tools\laragon\www\smarttrade\app\Controllers\PlanController.php(46): App\Models\Plan->getByUser(1, NULL, 1, 50)
+#2 E:\dev\tools\laragon\www\smarttrade\config\routes.php(164): App\Controllers\PlanController->index()
+#3 E:\dev\tools\laragon\www\smarttrade\config\routes.php(104): Router->callController('PlanController', 'index', Array)
+#4 E:\dev\tools\laragon\www\smarttrade\public\index.php(36): Router->dispatch('/plan', 'GET')
+#5 {main}
+=== END EXCEPTION ===
+
+=== getByUser() DEBUG 2025-11-17 02:15:31 ===
+userId: 1
+status: null
+page: 1, limit: 50, offset: 0
+Final Query: SELECT * FROM plans WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+Params: Array
+(
+    [0] => 1
+    [1] => 50
+    [2] => 0
+)
+
+Statement prepared successfully
+
+=== EXCEPTION ===
+Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''50' OFFSET '0'' at line 1
+Trace: #0 E:\dev\tools\laragon\www\smarttrade\app\Models\Plan.php(116): PDOStatement->execute(Array)
+#1 E:\dev\tools\laragon\www\smarttrade\app\Controllers\PlanController.php(46): App\Models\Plan->getByUser(1, NULL, 1, 50)
+#2 E:\dev\tools\laragon\www\smarttrade\config\routes.php(164): App\Controllers\PlanController->index()
+#3 E:\dev\tools\laragon\www\smarttrade\config\routes.php(104): Router->callController('PlanController', 'index', Array)
+#4 E:\dev\tools\laragon\www\smarttrade\public\index.php(36): Router->dispatch('/plan', 'GET')
+#5 {main}
+=== END EXCEPTION ===
+
+=== getByUser() DEBUG 2025-11-17 02:15:32 ===
+userId: 1
+status: null
+page: 1, limit: 50, offset: 0
+Final Query: SELECT * FROM plans WHERE user_id = ? ORDER BY created_at DESC LIMIT ? OFFSET ?
+Params: Array
+(
+    [0] => 1
+    [1] => 50
+    [2] => 0
+)
+
+Statement prepared successfully
+
+=== EXCEPTION ===
+Error: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''50' OFFSET '0'' at line 1
+Trace: #0 E:\dev\tools\laragon\www\smarttrade\app\Models\Plan.php(116): PDOStatement->execute(Array)
+#1 E:\dev\tools\laragon\www\smarttrade\app\Controllers\PlanController.php(46): App\Models\Plan->getByUser(1, NULL, 1, 50)
+#2 E:\dev\tools\laragon\www\smarttrade\config\routes.php(164): App\Controllers\PlanController->index()
+#3 E:\dev\tools\laragon\www\smarttrade\config\routes.php(104): Router->callController('PlanController', 'index', Array)
+#4 E:\dev\tools\laragon\www\smarttrade\public\index.php(36): Router->dispatch('/plan', 'GET')
+#5 {main}
+=== END EXCEPTION ===

@@ -1,0 +1,10 @@
+[2025-11-17 02:01:40] Using existing CSRF token: 8afceaccccc9473e005f4681c12a20420a5573d07c1b78d00f72a17f0a3b5f33 for session: ct78is7hfkjkc9o3t85jnts721
+[2025-11-17 02:01:40] Session data in generateToken: Array
+(
+    [csrf_token] => 8afceaccccc9473e005f4681c12a20420a5573d07c1b78d00f72a17f0a3b5f33
+    [user_id] => 1
+    [user_email] => rbsince1992@gmail.com
+    [login_attempts_rbsince1992@gmail.com_127.0.0.1] => 0
+    [user_name] => rajendra
+)
+

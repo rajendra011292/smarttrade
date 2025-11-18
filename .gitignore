@@ -1,0 +1,41 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+/vendor
+/node_modules
+composer.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+
+
+
+# Uploads
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# Cache
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+# Sessions
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+
+# OS
+.DS_Store
+*.exe
+*.dll
+
+# Testing
+/coverage
+.phpunit.result.cache

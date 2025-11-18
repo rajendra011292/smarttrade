@@ -1,0 +1,630 @@
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:45:36 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:45:49 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:46:17 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:46:43 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:49:52 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:49:58 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:52:40 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 02:52:48 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 03:03:59 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 03:15:58 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 03:52:26 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-17 03:55:21 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 09:30:46 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 09:31:17 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 12:56:01 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 13:26:27 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 13:52:28 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:50:24 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:50:31 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:50:55 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:51:18 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:52:16 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:55:10 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 14:57:28 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 15:11:58 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 15:27:54 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 15:28:21 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:04:36 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:21:26 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:23:51 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:26:08 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:26:12 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:26:14 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:52:43 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 16:57:44 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:07:17 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:07:24 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:13:59 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:14:14 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:30:27 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:30:37 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 17:30:47 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 3
+Total count: 3
+=== END DEBUG ===
