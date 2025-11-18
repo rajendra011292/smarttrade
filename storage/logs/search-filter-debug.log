@@ -628,3 +628,33 @@ ACTION: Getting plans with status: all
 Plans returned: 3
 Total count: 3
 === END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 18:20:03 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 4
+Total count: 4
+=== END DEBUG ===
+
+=== SEARCH/FILTER DEBUG 2025-11-18 18:21:43 ===
+QUERY_STRING: /plan
+_GET array: Array
+(
+    [/plan] => 
+)
+
+status: null
+search: 
+page: 1
+ACTION: Getting plans with status: all
+Plans returned: 5
+Total count: 5
+=== END DEBUG ===
